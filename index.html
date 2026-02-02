@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decidr - Smart Decisions for Solopreneurs</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚡ Decidr</h1>
+            <p>Stop overthinking. Start deciding.</p>
+            <nav>
+                <button id="nav-decide" class="active">New Decision</button>
+                <button id="nav-history">History</button>
+                <button id="nav-patterns">Patterns</button>
+            </nav>
+        </header>
+
+        <!-- Decision Input Section -->
+        <section id="decide-section" class="section active">
+            <div class="input-card">
+                <h2>What's the dilemma?</h2>
+                <textarea id="dilemma-input" placeholder="e.g., Should I incorporate in Estonia or stay in Hungary? Should I cut my underperforming YouTube channel?"></textarea>
+                <button id="start-btn" class="primary-btn">Start Analysis</button>
+            </div>
+
+            <!-- Questions Section (hidden initially) -->
+            <div id="questions-container" class="hidden">
+                <div class="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+                <div id="question-card">
+                    <h3 id="question-text"></h3>
+                    <div id="options-container"></div>
+                </div>
+            </div>
+
+            <!-- Result Section (hidden initially) -->
+            <div id="result-container" class="hidden">
+                <div class="result-card">
+                    <div id="recommendation-badge"></div>
+                    <h2 id="recommendation-title"></h2>
+                    <p id="recommendation-text"></p>
+                    <div class="confidence-meter">
+                        <span>Confidence:</span>
+                        <div class="meter">
+                            <div id="confidence-fill"></div>
+                        </div>
+                        <span id="confidence-percent">0%</span>
+                    </div>
+                    <div class="factors">
+                        <h4>Key Factors:</h4>
+                        <ul id="factors-list"></ul>
+                    </div>
+                    <button id="save-btn" class="primary-btn">Save Decision</button>
+                    <button id="restart-btn" class="secondary-btn">New Decision</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- History Section -->
+        <section id="history-section" class="section hidden">
+            <h2>Your Decision History</h2>
+            <div id="history-list"></div>
+        </section>
+
+        <!-- Patterns Section -->
+        <section id="patterns-section" class="section hidden">
+            <h2>Your Decision Patterns</h2>
+            <div class="patterns-grid">
+                <div class="pattern-card">
+                    <h3>🎯 Decision Style</h3>
+                    <p id="pattern-style">Analyzing...</p>
+                </div>
+                <div class="pattern-card">
+                    <h3>⚡ Risk Tolerance</h3>
+                    <p id="pattern-risk">Analyzing...</p>
+                </div>
+                <div class="pattern-card">
+                    <h3>🧠 Common Triggers</h3>
+                    <p id="pattern-triggers">Analyzing...</p>
+                </div>
+                <div class="pattern-card">
+                    <h3>📊 Success Rate</h3>
+                    <p id="pattern-success">Analyzing...</p>
+                </div>
+            </div>
+            <div class="insights">
+                <h3>💡 Personalized Insights</h3>
+                <ul id="insights-list"></ul>
+            </div>
+        </section>
+
+        <footer>
+            <p>Built by James 🐧 | For Fable</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
